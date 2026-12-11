@@ -7,6 +7,8 @@ Introduction
 
 The iris flower, scientifically known as Iris, is a distinctive genus of flowering plants. Within this genus, there are three primary species: Iris setosa, Iris versicolor, and Iris virginica. These species exhibit variations in their physical characteristics, particularly in the measurements of their sepal length, sepal width, petal length, and petal width.
 
+![image alt](https://github.com/MidhunR2001/Iris_image_classification/blob/8f4b9996fa6fb5285bb767b31c6772acc05937f2/Iris-Dataset-Classification-1024x367.png)
+
 Objective:
 
 The primary goal of this project is to leverage machine learning techniques to build a classification model that can accurately identify the species of iris flowers based on their measurements. The model aims to automate the classification process, offering a practical solution for identifying iris species.
