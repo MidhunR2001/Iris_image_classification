@@ -1,4 +1,4 @@
-here the complete algorithm of iris flower classification as collab file
+Here the complete algorithm of iris flower classification as collab file
 https://colab.research.google.com/drive/1jGCgxo0-4DkCvSz_KGmaaaM4rDoJCERo#scrollTo=ha4xHE0-9Zd7  
 
 # Iris_image_classification
